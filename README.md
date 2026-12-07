@@ -15,6 +15,7 @@ A comprehensive collection of Data Structures and Algorithms problems solved in 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0011-container-with-most-water) |
 | [0048-rotate-image](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0054-spiral-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0128-longest-consecutive-sequence) |
@@ -105,4 +106,12 @@ A comprehensive collection of Data Structures and Algorithms problems solved in 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0852-peak-index-in-a-mountain-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
