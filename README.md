@@ -27,6 +27,7 @@ A comprehensive collection of Data Structures and Algorithms problems solved in 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0048-rotate-image) |
 | [0231-power-of-two](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0231-power-of-two) |
@@ -84,6 +85,7 @@ A comprehensive collection of Data Structures and Algorithms problems solved in 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0002-add-two-numbers) |
 | [0231-power-of-two](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0231-power-of-two) |
 ## Enumeration
 |  |
@@ -114,4 +116,8 @@ A comprehensive collection of Data Structures and Algorithms problems solved in 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0011-container-with-most-water) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/shreyabhadoriaaa/DSA-Playbook/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
